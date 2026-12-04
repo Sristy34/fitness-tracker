@@ -4,7 +4,7 @@ import storage
 
 def show_sessions(sessions, heading=" All Workouts"):
     """print workouts in a neat table."""
-    print(f"\n---{heading}---")
+    print(f"\n {heading} ")
     if not sessions:
         print(" No workouts logged yet.")
         return
