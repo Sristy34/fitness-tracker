@@ -13,9 +13,7 @@ def load_data(filename=DATA_FILE):
     try:
         with open(filename, "r", encoding="utf-8") as file:
             data = json.load(file)
-    except (json.JSONDecodeError, V
-            
-            alueError, OSError):
+    except (json.JSONDecodeError, ValueError, OSError):
         # Empty or broken JSON file should not crash the program
         return [], 0.0
 

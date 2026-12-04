@@ -1,0 +1,13 @@
+{
+    "weekly_target": 0.0,
+    "sessions": [
+        {
+            "date": "2026-12-04",
+            "exercise": "Cycling",
+            "minutes": 20,
+            "effort": 6,
+            "intensity": "Medium",
+            "calories": 160.0
+        }
+    ]
+}
