@@ -1,13 +1,21 @@
 {
-    "weekly_target": 0.0,
+    "weekly_target": 160.0,
     "sessions": [
         {
-            "date": "2026-12-04",
-            "exercise": "Cycling",
+            "date": "2026-12-05",
+            "exercise": "Walking",
             "minutes": 20,
-            "effort": 6,
+            "effort": 5,
             "intensity": "Medium",
-            "calories": 160.0
+            "calories": 90.0
+        },
+        {
+            "date": "2026-12-05",
+            "exercise": "Walking",
+            "minutes": 20,
+            "effort": 5,
+            "intensity": "Medium",
+            "calories": 90.0
         }
     ]
 }
