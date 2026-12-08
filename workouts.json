@@ -27,11 +27,35 @@
         },
         {
             "date": "2026-12-08",
+            "exercise": "Swimming",
+            "minutes": 25,
+            "effort": 7,
+            "intensity": "Medium",
+            "calories": 225.0
+        },
+        {
+            "date": "2026-12-08",
+            "exercise": "Swimming",
+            "minutes": 60,
+            "effort": 4,
+            "intensity": "Medium",
+            "calories": 540.0
+        },
+        {
+            "date": "2026-12-08",
+            "exercise": "Walking",
+            "minutes": 50,
+            "effort": 2,
+            "intensity": "Easy",
+            "calories": 180.0
+        },
+        {
+            "date": "2026-12-08",
             "exercise": "Cycling",
-            "minutes": 500,
+            "minutes": 90,
             "effort": 8,
             "intensity": "Well Done",
-            "calories": 4800.0
+            "calories": 864.0
         }
     ]
 }
