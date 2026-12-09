@@ -1,7 +1,9 @@
+# I acknowledge the use of Google AI Studio (Gemini, Google, https://aistudio.google.com/)
+# to review my initial draft of cli.py and identify syntax, indentation, bracket/quote,
+# and naming errors (tracked in GitHub Issue #2). I used that feedback to fix the bugs
+# and test the corrected code myself.import main
 import main
 import storage
-
-
 def show_sessions(sessions, heading=" All Workouts"):
     """print workouts in a neat table."""
     print(f"\n {heading} ")
@@ -13,7 +15,7 @@ def show_sessions(sessions, heading=" All Workouts"):
         f"{'Min':<5} {'Effort':<16} {'Calories':<8} "
         
     )
-    print("-" *60)
+    print("-" *50)
 
     for i,s in enumerate(sessions, start=1):
         effort_info = f"{s['effort']} ({s['intensity']})"
@@ -52,7 +54,7 @@ def ask_target():
         try:
             goal=float(raw)
         except ValueError:
-            print("please enter numbers Only.")
+            print("Please enter numbers Only.")
             continue
         if goal < 0:
             print("Target cannot be negative.")

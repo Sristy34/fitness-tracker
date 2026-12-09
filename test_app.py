@@ -1,3 +1,6 @@
+# I acknowledge the use of Google AI Studio (Gemini, Google, https://aistudio.google.com/)
+# to review drafts of my code and provide feedback on syntax, indentation, typing errors,
+# and program logic. All code was written and corrected by me.from datetime import date
 from datetime import date
 import os
 import unittest

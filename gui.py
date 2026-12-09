@@ -1,3 +1,7 @@
+# I acknowledge the use of Google AI Studio (Gemini, Google, https://aistudio.google.com/)
+# to review my initial draft of gui.py and point out indentation issues, widget casing and
+# placement mistakes, missing input/button widgets, dictionary key typos, and validation
+# gaps (tracked in GitHub Issue #3). I applied the fixes and retyped the corrections myself.import tkinter as tk
 import tkinter as tk
 from tkinter import messagebox
 
@@ -63,7 +67,7 @@ def run_gui():
         if mins_raw == "" or effort_raw == "":
             messagebox.showerror("Missing Input", "Please enter minutes and effort.")
             return
-        try:
+        try: 
             mins = int(mins_raw)
             effort = int(effort_raw)
         except ValueError:
